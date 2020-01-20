@@ -1,5 +1,5 @@
 # Efnisyfirlit
-[Home]()
+[Home](https://github.com/Bjarkikop/rob2b3u/wiki)
 1. [Euphoria]()
 2. [GDD Skjal]()
 3. [Saga Leiks]()
