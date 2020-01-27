@@ -1,3 +1,10 @@
+**Forritunartungumál notað**
+  _c++_
+
+**Foritunar svæði notað**
+ _VEXcode V5 Text_
+
+
 **1. Konstantar:**
  
 ```cpp 
