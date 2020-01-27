@@ -14,4 +14,7 @@ Heimildir um Vélbúnaður
   1. [System Bundle](https://www.vexrobotics.com/276-7000.html)
   2. [Booster Kit](https://www.vexrobotics.com/276-2232.html)
 
+Leikreglur
+  1. [Leikreglur](https://content.vexrobotics.com/docs/vrc-tower-takeover/GameManual-20190816.pdf)
+
 ("Framhald á heimildum")
