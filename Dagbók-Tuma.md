@@ -3,3 +3,5 @@ Við erum búnir að vera skrifa um verkefnið og leik reglur og um keppnina,
 bætum upp í github wiki-ið með öllum upplýsingunum sem við skrifuðum um leikin
 Og líka um vélmenni og forittunar tungumál við notum og foritt.
 **Kláruðum Github wiki**
+
+## 29-Jan-2020
