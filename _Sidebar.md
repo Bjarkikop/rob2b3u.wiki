@@ -6,6 +6,7 @@
 4. [Lýsingar á Leiknum](https://github.com/Bjarkikop/rob2b3u/wiki/L%C3%BDsingar-%C3%A1-leiknum)
 5. [Forritunarreglur](https://github.com/Bjarkikop/rob2b3u/wiki/Forritunarreglur)
 6. [Lýsing á Vélmenni](https://github.com/Bjarkikop/rob2b3u/wiki/L%C3%BDsing-%C3%A1-V%C3%A9lmenni)
+7. [Þýddar leikreglur](https://github.com/Bjarkikop/rob2b3u/blob/master/skyrsla/LeikReglur.pdf)
 
 ***
 
