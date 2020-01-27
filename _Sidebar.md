@@ -8,5 +8,8 @@
 ***
 
 ## Heimildir
-1. 
-2. 
+Heimildir um Vélbúnaður
+  1. [System Bundle](https://www.vexrobotics.com/276-7000.html)
+  2. [Booster Kit](https://www.vexrobotics.com/276-2232.html)
+
+("Framhald á heimildum")
