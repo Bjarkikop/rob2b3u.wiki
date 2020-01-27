@@ -1,2 +1,3 @@
-**1/27/2020**
-  _Klárað efnisyfirlit á github._
+### 1/27/2020
+
+Kláruðum efnisyfirlitið inná github.
