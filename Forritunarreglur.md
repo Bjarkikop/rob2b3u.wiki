@@ -47,6 +47,15 @@ while(x < 10){
   x++;
 }
 ```
-
+**6. If statement**
+```cpp 
+int i = 0;
+if(i = 5){
+ i = 0;
+}
+else {
+ i++;
+}
+```
 
 
