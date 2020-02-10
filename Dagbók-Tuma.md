@@ -5,3 +5,10 @@ Og líka um vélmenni og forittunar tungumál við notum og foritt.
 **Kláruðum Github wiki**
 
 ## 29-Jan-2020
+Undirbjukum okkur til að bygja vélmenið
+
+## 3-Feb-2020
+Byrjuðum að setja saman vélmenið
+
+## 10-Feb-2020
+Héldum áfram að setja saman vélmenið
