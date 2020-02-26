@@ -10,5 +10,5 @@ Undirbjukum okkur til að bygja vélmenið
 ## 3-Feb-2020
 Byrjuðum að setja saman vélmenið
 
-## 10-Feb-2020
+## 10-Feb-2020 til 26-Feb-20
 Héldum áfram að setja saman vélmenið
