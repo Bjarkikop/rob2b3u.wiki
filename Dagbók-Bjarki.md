@@ -5,3 +5,9 @@ Byrjaði að þýða leikreglur
 
 ### 1/27/2020
 Kláraði að þýða leikreglur.
+
+### 2/3/2020
+Byrjuðum að byggja vélmennið.
+
+### 10/2/2020 - 
+Erum ennþá að byggja vélmennið.
