@@ -12,3 +12,6 @@ Byrjuðum að setja saman vélmenið
 
 ## 10-Feb-2020 til 26-Feb-20
 Héldum áfram að setja saman vélmenið
+
+2-mar-2020 til ?????
+buin að vera heima og eigum bara að vinna á vefsíðunni 
